@@ -5,7 +5,7 @@ List<NameValuePair> params = new ArrayList<NameValuePair>();
         params.add(new BasicNameValuePair("password", passwd));//
         try {
             HttpEntity entity = new UrlEncodedFormEntity(params, "UTF-8");//设置编码格式
-            request.setEntity(entity);//
+            request.setEntity(entity);//pplplplplpl
             HttpClient client = new DefaultHttpClient();
             HttpResponse response = client.execute(request);//发送请求，并等待response
             if(response.getStatusLine().getStatusCode() == 200){
