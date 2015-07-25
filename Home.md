@@ -13,7 +13,7 @@ List<NameValuePair> params = new ArrayList<NameValuePair>();
                 Toast.makeText(getApplicationContext(), "登录成功",
                         Toast.LENGTH_SHORT).show();
             }else{
-                Log.i(TAG_STRING, "erro");
+                Log.i(TAG_STRING, "erro");kkkk
                 Toast.makeText(getApplicationContext(), "登录失败",
                         Toast.LENGTH_SHORT).show();
             }
